@@ -1,0 +1,8 @@
+# Backend environment files
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+
+# Dependency folders
+Backend/node_modules
+Frontend/node_modules
